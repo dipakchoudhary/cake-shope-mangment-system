@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container { max-width: 800px; margin: 0 auto; padding: 16px; }
+header { display: flex; align-items: center; justify-content: space-between; }
+nav button { margin-left: 8px; }
+nav .active { font-weight: bold; text-decoration: underline; }
+
+.order-form, .admin { margin-top: 16px; display: grid; gap: 12px; }
+label { display: grid; gap: 4px; }
+input, select, button { padding: 8px; }
+.items { display: grid; gap: 8px; }
+.items-header { display: grid; grid-template-columns: 1fr 100px 80px; gap: 8px; font-weight: bold; }
+.item-row { display: grid; grid-template-columns: 1fr 100px 80px; gap: 8px; }
+.orders { display: grid; gap: 12px; }
+.order-card { display:none; }
+.row { margin: 4px 0; }
+.small { font-size: 12px; color: #555; }
+.alert { padding: 8px; border-radius: 6px; }
+.alert.success { background: #e6ffed; border: 1px solid #b7eb8f; }
+.alert.error { background: #fff2f0; border: 1px solid #ffccc7; }
+
+.table-wrap { overflow: auto; }
+.orders-table { width: 100%; border-collapse: collapse; }
+.orders-table th, .orders-table td { border: 1px solid #e5e5e5; padding: 8px; text-align: left; vertical-align: top; }
+.orders-table thead th { background: #fafafa; }

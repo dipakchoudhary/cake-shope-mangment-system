@@ -1,0 +1,53 @@
+{
+  "lastId": 2,
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "fipak",
+      "phone": "787888",
+      "address": "at post bamabhasa",
+      "items": [
+        {
+          "name": "fjiso",
+          "quantity": 4
+        }
+      ],
+      "note": "iodjfij",
+      "status": "confirmed",
+      "createdAt": "2025-10-03T09:19:28.835Z",
+      "updatedAt": "2025-10-03T09:19:41.456Z"
+    },
+    {
+      "id": 2,
+      "customerName": "dipak choudhary",
+      "phone": "7347",
+      "address": "akjhfdsf",
+      "items": [
+        {
+          "name": "dsf",
+          "quantity": 1
+        },
+        {
+          "name": "dd",
+          "quantity": 1
+        },
+        {
+          "name": "dd",
+          "quantity": 1
+        },
+        {
+          "name": "sd",
+          "quantity": 1
+        },
+        {
+          "name": "sd",
+          "quantity": 1
+        }
+      ],
+      "note": "",
+      "status": "pending",
+      "createdAt": "2025-10-03T09:25:47.721Z",
+      "updatedAt": "2025-10-03T09:25:47.721Z"
+    }
+  ]
+}
